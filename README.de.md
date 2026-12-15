@@ -62,6 +62,13 @@ Das kompilierte Modul liegt als `frontend/public/wasm/sorts.wasm` im Repository.
 cd wasm && npm install && npm run build
 ```
 
+## CI/CD
+Bei jedem Push und Pull Request läuft GitHub Actions:
+- Typecheck, Tests mit Coverage und Build für Backend und Frontend
+- Coverage-Berichte als Download unter "Artifacts"
+- Docker-Image wird gebaut (bei Push auf main auch in die GitHub Container Registry)
+- Dependabot schlägt wöchentlich kleine Paket-Updates vor (Major-Updates ignoriert)
+
 ## Projektstruktur
 
 ```

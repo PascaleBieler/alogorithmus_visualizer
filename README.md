@@ -62,6 +62,12 @@ The compiled module is committed as `frontend/public/wasm/sorts.wasm`. To rebuil
 cd wasm && npm install && npm run build
 ```
 
+## CI/CD
+GitHub Actions runs on every push and pull request:
+- Typecheck, tests with coverage and build for backend and frontend
+- Coverage reports available for download under "Artifacts"
+- Docker image is built to verify the Dockerfile
+- Dependabot suggests minor dependency updates weekly (major updates ignored)
 ## Project structure
 
 ```
