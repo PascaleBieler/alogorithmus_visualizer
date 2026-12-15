@@ -1,3 +1,4 @@
+[![CI](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml)
 # AlgoLens
 
 [English version](README.md)
