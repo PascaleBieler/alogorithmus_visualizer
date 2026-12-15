@@ -1,7 +1,5 @@
 # Requirement checklist
 
-Mapping of the assessment criteria (combined project, group of two) to the implementation.
-
 ## Web programming (SPA)
 
 | Criterion                                     | Where |
