@@ -7,16 +7,12 @@ jobs:
     strategy:
       matrix:
         workspace: [backend, frontend]
-    defaults: { run: { working-directory: alogorithmus_visulizer } }
     steps:
       - uses: actions/checkout@v4
-      - run: ls -la && ls -la */
-        working-directory: .
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: alogorithmus_visulizer/package-lock.json
       - run: npm ci
       - run: npm run typecheck -w ${{ matrix.workspace }}
       - run: npm run coverage -w ${{ matrix.workspace }}
