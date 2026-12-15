@@ -1,0 +1,12 @@
+{
+  "name": "algolens-wasm",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sorting algorithms in AssemblyScript, compiled to WebAssembly for the benchmark page",
+  "scripts": {
+    "build": "asc assembly/index.ts --outFile ../frontend/public/wasm/sorts.wasm --optimizeLevel 3 --shrinkLevel 0 --runtime stub --noAssert"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.28.21"
+  }
+}

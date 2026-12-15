@@ -1,0 +1,11 @@
+services:
+  algolens:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      JWT_SECRET: change-me-in-production
+    volumes:
+      - algolens-data:/data
+volumes:
+  algolens-data:
