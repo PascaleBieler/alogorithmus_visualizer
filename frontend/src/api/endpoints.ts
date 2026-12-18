@@ -16,7 +16,7 @@ export interface RunFilter {
   algorithm?: string; engine?: string; minSize?: string; maxSize?: string; sort?: string; page?: number; pageSize?: number;
 }
 
-/** Typed wrappers for every endpoint of the AlgoLens REST API. */
+/** Typed wrappers for every endpoint of the Algorithmus Visualizer REST API. */
 export const api = {
   root: (signal?: Signal) => apiFetch<ApiRoot>('/api', { signal }),
 

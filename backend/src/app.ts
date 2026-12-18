@@ -36,7 +36,7 @@ export function createApp({ db, secret, staticDir }: AppOptions): Express {
 
   app.get('/api', (_req, res) => {
     res.json({
-      name: 'AlgoLens API',
+      name: 'Algorithmus Visualizer API',
       version: '1.0.0',
       _links: {
         self: link('/api'),

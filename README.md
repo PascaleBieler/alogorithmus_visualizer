@@ -1,9 +1,9 @@
 [![CI](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml)
-# AlgoLens
+# Algorithmus Visualizer
 
 [Deutsche Version](README.de.md)
 
-AlgoLens is an algorithm visualization tool. It animates sorting, searching, pathfinding, graph and tree algorithms step by step, compares JavaScript with WebAssembly in a benchmark and lets users share input datasets and benchmark results through a REST API.
+Algorithmus Visualizer is an algorithm visualization tool. It animates sorting, searching, pathfinding, graph and tree algorithms step by step, compares JavaScript with WebAssembly in a benchmark and lets users share input datasets and benchmark results through a REST API.
 
 The project combines both parts of the module *Webprogrammierung* (HWR Berlin, WiSe 2026):
 
@@ -41,11 +41,11 @@ Alternatively with Docker: `docker compose up --build`.
 
 ### Environment variables (backend)
 
-| Variable | Default | Purpose |
-| --- | --- | --- |
-| `PORT` | `3000` | HTTP port |
-| `DB_FILE` | `backend/data/algolens.db` | SQLite database file |
-| `JWT_SECRET` | random per start | Secret used to sign login tokens |
+| Variable | Default                                  | Purpose |
+| --- |------------------------------------------| --- |
+| `PORT` | `3000`                                   | HTTP port |
+| `DB_FILE` | `backend/data/Algorithmus_Visualizer.db` | SQLite database file |
+| `JWT_SECRET` | random per start                         | Secret used to sign login tokens |
 
 ### Tests and coverage
 
@@ -71,7 +71,7 @@ GitHub Actions runs on every push and pull request:
 ## Project structure
 
 ```
-algolens/
+Algorithmus_Visualizer/
 ├─ backend/            Express REST API
 │  ├─ src/             app, routes, auth, database, seed data
 │  └─ test/            API integration tests (Supertest)

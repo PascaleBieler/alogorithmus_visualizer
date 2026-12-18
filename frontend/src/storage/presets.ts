@@ -15,7 +15,7 @@ export interface Preset extends PresetInput {
   updatedAt: string;
 }
 
-const DB_NAME = 'algolens';
+const DB_NAME = 'Algorithmus_Visualizer';
 const STORE = 'presets';
 
 /** Opens the IndexedDB database and creates the object store on first use. */

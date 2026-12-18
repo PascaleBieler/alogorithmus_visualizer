@@ -2,16 +2,16 @@
 
 ```
 Browser (SPA)                                 Node.js server
-┌───────────────────────────────┐   HTTP/JSON  ┌─────────────────────────────┐
-│ React pages ─ React Router    │ ───────────▶ │ Express 5                    │
-│   │                           │   /api/...   │  ├ security headers          │
-│   ├ algorithms/ (pure TS)     │              │  ├ express.json()            │
-│   ├ benchmark/ ─ sorts.wasm   │              │  ├ authenticate (JWT/Basic)  │
-│   ├ api/ (fetch client)       │              │  ├ routes/*                  │
-│   ├ localStorage (settings,   │              │  └ errorHandler              │
-│   │   token)                  │              │        │                     │
-│   └ IndexedDB (presets)       │              │   node:sqlite (algolens.db)  │
-└───────────────────────────────┘              └─────────────────────────────┘
+┌───────────────────────────────┐   HTTP/JSON  ┌────────────────────────────────────────────┐
+│ React pages ─ React Router    │ ───────────▶ │ Express 5                                  │
+│   │                           │   /api/...   │  ├ security headers                        │
+│   ├ algorithms/ (pure TS)     │              │  ├ express.json()                          │
+│   ├ benchmark/ ─ sorts.wasm   │              │  ├ authenticate (JWT/Basic)                │
+│   ├ api/ (fetch client)       │              │  ├ routes/*                                │
+│   ├ localStorage (settings,   │              │  └ errorHandler                            │
+│   │   token)                  │              │        │                                   │
+│   └ IndexedDB (presets)       │              │   node:sqlite (Algorithmus_Visualizer.db)  │
+└───────────────────────────────┘              └────────────────────────────────────────────┘
 ```
 
 ## Frontend

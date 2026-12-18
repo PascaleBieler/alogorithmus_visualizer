@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { onUnauthorized } from '@/api/client';
 import { api } from '@/api/endpoints';
 
-export const AUTH_KEY = 'algolens.auth';
+export const AUTH_KEY = 'algorithmus_visualizer.auth';
 
 interface Session {
   token: string;

@@ -119,7 +119,7 @@ export const en = {
   'view.tree': 'Binary search tree with {count} nodes',
 
   'home.title': 'See algorithms think',
-  'home.intro': 'AlgoLens animates classic algorithms step by step. Pick an algorithm, change the input and watch every comparison, swap and visited node.',
+  'home.intro': 'Algorithmus Visualizer animates classic algorithms step by step. Pick an algorithm, change the input and watch every comparison, swap and visited node.',
   'home.start': 'Start with sorting',
   'home.sorting': 'Seven sorting algorithms with comparison and swap counters.',
   'home.searching': 'Linear vs. binary search on a sorted array.',
@@ -223,7 +223,7 @@ export const en = {
   'benchmark.note': 'Times are the median of all repetitions and depend on your device and browser. The sort itself is measured, without copying data.',
 
   'algorithms.title': 'Algorithm catalog',
-  'algorithms.intro': 'All algorithms of AlgoLens with their complexity. The data comes from the REST API.',
+  'algorithms.intro': 'All algorithms of Algorithmus Visualizer with their complexity. The data comes from the REST API.',
   'algorithms.searchPlaceholder': 'e.g. heap',
   'algorithms.stable': 'Stable',
   'algorithms.inPlace': 'In-place',
@@ -346,8 +346,8 @@ export const en = {
   'settings.clearPresets': 'Delete all presets',
   'settings.presetsCleared': 'All presets were deleted.',
 
-  'about.title': 'About AlgoLens',
-  'about.intro': 'AlgoLens was built for the module "Webprogrammierung" (HWR Berlin, winter term 2026) as a combined single-page application and REST API.',
+  'about.title': 'About Algorithmus Visualizer',
+  'about.intro': 'Algorithmus Visualizer was built for the module "Webprogrammierung" (HWR Berlin, winter term 2026) as a combined single-page application and REST API.',
   'about.stackTitle': 'Technology',
   'about.stack.frontend': 'Frontend: React 19, TypeScript, React Router and Vite as a single-page application.',
   'about.stack.backend': 'Backend: Node.js with Express 5, a REST API (Richardson level 3 with HATEOAS links) and SQLite.',

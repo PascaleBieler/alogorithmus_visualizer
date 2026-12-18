@@ -11,7 +11,7 @@ export interface Settings {
   showValues: boolean;
 }
 
-export const SETTINGS_KEY = 'algolens.settings';
+export const SETTINGS_KEY = 'algorithmus_visualizer.settings';
 
 const browserLanguage = (): Language =>
   typeof navigator !== 'undefined' && navigator.language?.toLowerCase().startsWith('de') ? 'de' : 'en';

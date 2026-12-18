@@ -101,7 +101,7 @@ export function idParam(req: Request, notFoundMessage: string): number {
 /** Express error handler that serialises errors in a uniform JSON format. */
 export function errorHandler(err: unknown, _req: Request, res: Response, _next: NextFunction): void {
   if (err instanceof HttpError) {
-    if (err.status === 401) res.set('WWW-Authenticate', 'Bearer realm="algolens", Basic realm="algolens"');
+    if (err.status === 401) res.set('WWW-Authenticate', 'Bearer realm="Algorithmus Visualizer", Basic realm="Algorithmus Visualizer"');
     res.status(err.status).json({ error: { status: err.status, message: err.message, details: err.details } });
     return;
   }

@@ -38,7 +38,7 @@ const b64url = (input: Buffer | string) => Buffer.from(input).toString('base64ur
 export function signToken(user: AuthUser, secret: string, now = Math.floor(Date.now() / 1000)): { token: string; expiresAt: string } {
   const header = b64url(JSON.stringify({ alg: 'HS256', typ: 'JWT' }));
   const exp = now + TOKEN_TTL_SECONDS;
-  const payload = b64url(JSON.stringify({ iss: 'algolens', sub: String(user.id), name: user.username, iat: now, exp }));
+  const payload = b64url(JSON.stringify({ iss: 'Algorithmus Visualizer', sub: String(user.id), name: user.username, iat: now, exp }));
   const signature = createHmac('sha256', secret).update(`${header}.${payload}`).digest('base64url');
   return { token: `${header}.${payload}.${signature}`, expiresAt: new Date(exp * 1000).toISOString() };
 }

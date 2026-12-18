@@ -56,7 +56,7 @@ export function Layout() {
         </button>
         <NavLink to="/" className="brand" end>
           <img src="/favicon.svg" alt="" width="28" height="28" />
-          <span>AlgoLens</span>
+          <span>Algorithmus Visualizer</span>
         </NavLink>
         <div className="topbar-actions">
           <button
@@ -117,7 +117,7 @@ export function Layout() {
       </div>
 
       <footer className="footer">
-        <span>© {new Date().getFullYear()} AlgoLens</span>
+        <span>© {new Date().getFullYear()} Algorithmus Visualizer</span>
         <span>{t('footer.text')}</span>
       </footer>
     </div>

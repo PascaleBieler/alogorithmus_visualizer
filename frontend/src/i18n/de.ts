@@ -121,7 +121,7 @@ export const de: Record<TranslationKey, string> = {
   'view.tree': 'Binärer Suchbaum mit {count} Knoten',
 
   'home.title': 'Algorithmen beim Denken zusehen',
-  'home.intro': 'AlgoLens animiert klassische Algorithmen Schritt für Schritt. Wähle einen Algorithmus, ändere die Eingabe und verfolge jeden Vergleich, jeden Tausch und jeden besuchten Knoten.',
+  'home.intro': 'Der Algorithmus Visualizer animiert klassische Algorithmen Schritt für Schritt. Wähle einen Algorithmus, ändere die Eingabe und verfolge jeden Vergleich, jeden Tausch und jeden besuchten Knoten.',
   'home.start': 'Mit Sortieren beginnen',
   'home.sorting': 'Sieben Sortierverfahren mit Zählern für Vergleiche und Vertauschungen.',
   'home.searching': 'Lineare und binäre Suche auf einem sortierten Array.',
@@ -225,7 +225,7 @@ export const de: Record<TranslationKey, string> = {
   'benchmark.note': 'Die Zeiten sind der Median aller Wiederholungen und hängen von Gerät und Browser ab. Gemessen wird nur das Sortieren, ohne das Kopieren der Daten.',
 
   'algorithms.title': 'Algorithmenkatalog',
-  'algorithms.intro': 'Alle Algorithmen von AlgoLens mit ihrer Komplexität. Die Daten kommen aus der REST-API.',
+  'algorithms.intro': 'Alle Algorithmen des Algorithmus Visualizer mit ihrer Komplexität. Die Daten kommen aus der REST-API.',
   'algorithms.searchPlaceholder': 'z. B. heap',
   'algorithms.stable': 'Stabil',
   'algorithms.inPlace': 'In-place',
@@ -348,8 +348,8 @@ export const de: Record<TranslationKey, string> = {
   'settings.clearPresets': 'Alle Vorlagen löschen',
   'settings.presetsCleared': 'Alle Vorlagen wurden gelöscht.',
 
-  'about.title': 'Über AlgoLens',
-  'about.intro': 'AlgoLens entstand im Modul „Webprogrammierung“ (HWR Berlin, Wintersemester 2026) als kombinierte Single-Page-Application und REST-API.',
+  'about.title': 'Über Algorithmus Visualizer',
+  'about.intro': 'Der Algorithmus Visualizer entstand im Modul „Webprogrammierung“ (HWR Berlin, Wintersemester 2026) als kombinierte Single-Page-Application und REST-API.',
   'about.stackTitle': 'Technik',
   'about.stack.frontend': 'Frontend: React 19, TypeScript, React Router und Vite als Single-Page-Application.',
   'about.stack.backend': 'Backend: Node.js mit Express 5, eine REST-API (Richardson-Stufe 3 mit HATEOAS-Links) und SQLite.',

@@ -4,7 +4,7 @@ import { createApp } from './app.js';
 import { openDatabase } from './db.js';
 
 const port = Number(process.env.PORT ?? 3000);
-const dbFile = process.env.DB_FILE ?? fileURLToPath(new URL('../data/algolens.db', import.meta.url));
+const dbFile = process.env.DB_FILE ?? fileURLToPath(new URL('../data/Algorithmus_Visualizer.db', import.meta.url));
 const staticDir = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
 
 let secret = process.env.JWT_SECRET;
@@ -15,5 +15,5 @@ if (!secret) {
 
 const app = createApp({ db: openDatabase(dbFile), secret, staticDir });
 app.listen(port, () => {
-  console.log(`AlgoLens API running on http://localhost:${port}/api`);
+  console.log(`Algorithmus Visualizer API running on http://localhost:${port}/api`);
 });

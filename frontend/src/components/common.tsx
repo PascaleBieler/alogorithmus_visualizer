@@ -7,7 +7,7 @@ import { useT } from '@/i18n';
 /** Sets the document title for the current page. */
 export function useTitle(title: string): void {
   useEffect(() => {
-    document.title = `${title} · AlgoLens`;
+    document.title = `${title} · Algorithmus Visualizer`;
   }, [title]);
 }
 

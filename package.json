@@ -1,8 +1,8 @@
 {
-  "name": "algolens",
+  "name": "algorithmus_visualizer",
   "private": true,
   "version": "1.0.0",
-  "description": "AlgoLens - an algorithm visualization tool (React SPA + Express REST API)",
+  "description": "Algorithmus Visualizer - an algorithm visualization tool (React SPA + Express REST API)",
   "workspaces": ["backend", "frontend"],
   "engines": { "node": ">=22.13.0" },
   "scripts": {

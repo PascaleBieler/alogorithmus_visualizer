@@ -1,11 +1,11 @@
 services:
-  algolens:
+  algorithmus_visualizer:
     build: .
     ports:
       - "3000:3000"
     environment:
       JWT_SECRET: change-me-in-production
     volumes:
-      - algolens-data:/data
+      - Algorithmus_Visualizer-data:/data
 volumes:
-  algolens-data:
+  Algorithmus_Visualizer-data:

@@ -1,9 +1,9 @@
 [![CI](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/PascaleBieler/alogorithmus_visualizer/actions/workflows/ci.yml)
-# AlgoLens
+# Algorithmus Visualizer
 
 [English version](README.md)
 
-AlgoLens ist ein Werkzeug zur Visualisierung von Algorithmen. Es animiert Sortier-, Such-, Wegfindungs-, Graph- und Baumalgorithmen Schritt für Schritt und vergleicht in einem Benchmark JavaScript mit WebAssembly. Über eine REST-API können Nutzer Eingabe-Datensätze teilen und ihre Benchmark-Ergebnisse speichern.
+Algorithmus Visualizer ist ein Werkzeug zur Visualisierung von Algorithmen. Es animiert Sortier-, Such-, Wegfindungs-, Graph- und Baumalgorithmen Schritt für Schritt und vergleicht in einem Benchmark JavaScript mit WebAssembly. Über eine REST-API können Nutzer Eingabe-Datensätze teilen und ihre Benchmark-Ergebnisse speichern.
 
 Das Projekt verbindet beide Teile des Moduls *Webprogrammierung* (HWR Berlin, WiSe 2026):
 
@@ -41,11 +41,11 @@ Alternativ mit Docker: `docker compose up --build`.
 
 ### Umgebungsvariablen (Backend)
 
-| Variable | Standardwert | Zweck |
-| --- | --- | --- |
-| `PORT` | `3000` | HTTP-Port |
-| `DB_FILE` | `backend/data/algolens.db` | SQLite-Datenbankdatei |
-| `JWT_SECRET` | bei jedem Start zufällig | Geheimnis zum Signieren der Login-Tokens |
+| Variable | Standardwert                             | Zweck |
+| --- |------------------------------------------| --- |
+| `PORT` | `3000`                                   | HTTP-Port |
+| `DB_FILE` | `backend/data/Algorithmus_Visualizer.db` | SQLite-Datenbankdatei |
+| `JWT_SECRET` | bei jedem Start zufällig                 | Geheimnis zum Signieren der Login-Tokens |
 
 ### Tests und Coverage
 
@@ -72,7 +72,7 @@ Bei jedem Push und Pull Request läuft GitHub Actions:
 ## Projektstruktur
 
 ```
-algolens/
+Algorithmus_Visualizer/
 ├─ backend/            Express-REST-API
 │  ├─ src/             App, Routen, Authentifizierung, Datenbank, Seed-Daten
 │  └─ test/            API-Integrationstests (Supertest)
@@ -88,7 +88,7 @@ algolens/
 
 ## Dokumentation
 
-- [Architektur](docs/de/architektur.md)
-- [REST-API-Referenz](docs/de/api.md)
-- [Code-Stil](docs/de/code-stil.md)
-- [Anforderungs-Checkliste](docs/de/anforderungen.md)
+- [Architektur](docs/architecture.md)
+- [REST-API-Referenz](docs/api.md)
+- [Code-Stil](docs/code-style.md)
+- [Anforderungs-Checkliste](docs/requirements.md)
